@@ -1,0 +1,8 @@
+{
+    "name": "open-regen-plugin",
+    "description": "Development assistant plugin for open-regen project",
+    "version": "1.0.0",
+    "author": {
+        "name": "Huang EnJUN"
+    }
+}

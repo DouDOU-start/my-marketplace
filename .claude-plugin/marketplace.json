@@ -1,0 +1,18 @@
+{
+  "name": "my-marketplace",
+  "owner": {
+    "name": "Huang EnJUN"
+  },
+  "plugins": [
+    {
+      "name": "my-first-plugin",
+      "source": "./my-first-plugin",
+      "description": "My first test plugin"
+    },
+    {
+      "name": "open-regen-plugin",
+      "source": "./open-regen-plugin",
+      "description": "Development assistant plugin for open-regen project"
+    }
+  ]
+}
